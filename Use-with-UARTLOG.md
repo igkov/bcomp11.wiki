@@ -9,7 +9,7 @@ Simple connection (only Vcc, RX, TX, GND):
 
 # File `tx.txt`
 
-You need create configuration file (it file UART LOGGER transmit in start). Body of this file:
+For use BCOMP11 with UART LOGGER, please check, that elog active in firmware. If using CANHACKER firmware, you need create configuration file `tx.txt` (it file UART LOGGER transmit in start). Body of this file:
 
 <img src="http://igorkov.org/images/canhacker-init.png">
 
@@ -17,4 +17,4 @@ You need create configuration file (it file UART LOGGER transmit in start). Body
 
 # Speed
 
-Default CANHACKER speed is 115200bps, butalso support 256000bps (UART LOGGER support this speed too).
+Default CANHACKER speed is 115200bps, but also support 256000bps (UART LOGGER support this speed too).
