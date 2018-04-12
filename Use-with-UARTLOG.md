@@ -2,6 +2,8 @@
 
 * [UART Logger](http://uartlog.ru)
 
+Simple connection (only Vcc, RX, TX, GND):
+
 <img src="http://igorkov.org/images/canhacker-uartlog1.jpg">
 <img src="http://igorkov.org/images/canhacker-uartlog2.jpg">
 
