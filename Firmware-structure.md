@@ -12,7 +12,7 @@ File `dbg.h`:
 
 File `event.h`:
 * `MAX_EVENT` - maximum count of events process.
-* `EVENT_64BIT` - set to 1, for 64-bit ms count. It need, for coreect work, if MCU will be work more 40 days without resets.
+* `EVENT_64BIT` - set to 1, for 64-bit ms count. It need, for corect work, if MCU will be work more 40 days without resets.
 * `EVENTS_FREQ` - count of calls `SysTick_Handler()` per second.
 
 # Project structure
@@ -34,7 +34,7 @@ Asynchronous functions:
 
 ## File `bcomp.h`
 
-File `bcomp.h` contain key defines for configuration project and main structure defines, as `bcomp_t` with all parameters and calculations and `bconfig_t` this standart configuration (warning levels, .
+File `bcomp.h` contain key defines for configuration project and main structure defines, as `bcomp_t` with all parameters and calculations and `bconfig_t` this standart configuration (warning levels, OLED and EEPROM type, default settings for warning levels and etc.).
 
 ## File `virtuino.c`
 
