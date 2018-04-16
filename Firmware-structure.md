@@ -3,7 +3,9 @@
 File `bcomp.h`:
 * `VIRTUINO_SUPPORT` - set to 1, for supporting Virtuino communication.
 * `INSIDE_VERSION` - set to 1, for setting inside version.
-* TODO: `PAJERO_SPECIFIC` - set to 1, for include specific functions for Mitsubishi Pajero Sport.
+* `PAJERO_SPECIFIC` - set to 1, for include specific functions for Mitsubishi Pajero Sport.
+* `GRAPH_SUPPORT` - set to 0, for disable OLED-screen support (only elog or Virtuino output data).
+* `ELOG_SUPPORT` - set to 1, for sending data to uart-logger device. Unsupport this option with `VIRTUINO_SUPPORT`.
 
 File `dbg.h`:
 * `_DBGOUT` - define it for debug outputs via `DBG()` function to UART.
