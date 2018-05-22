@@ -17,6 +17,10 @@ File `event.h`:
 * `EVENT_64BIT` - set to 1, for 64-bit ms count. It need, for corect work, if MCU will be work more 40 days without resets.
 * `EVENTS_FREQ` - count of calls `SysTick_Handler()` per second.
 
+File `buttons.h`
+* `BUTTONS_ANALOG` - support analog (resistive matrix) buttons.
+* `BUTTONS_SUPPORT_LONG` - support long-time button press. For using only one button.
+
 # Project structure
 
 ## File `obd.c`
@@ -56,7 +60,7 @@ Configuration menu file. It config some parameters of BCOMP firmware in graphica
 
 ## File `buttons.c`
 
-Module of buttons support.
+Module of buttons support. Support analog and digital buttons.
 
 ## File `nmea.c`
 
