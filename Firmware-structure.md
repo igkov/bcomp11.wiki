@@ -63,6 +63,15 @@ This module monitoring parameters and warning events, if parameters go over allo
 
 Logging module for transmit some parameters to UART. External device for saving it some as: <a href="http://uartlog.ru">UART Logger</a> or <a href="https://ru.aliexpress.com/item/Openlog-cleanflight-naze32-SP-F3-blackbox-flash-recorder-data-logger-recorder-UART-port-download-debugger-for/32813290814.html">OpenLog Blackbox</a>.
 
+Output format is CSV.
+
+```
+time;speed;rpm;trans;batt;fuel;dfuel;lon;lat;gtime;gdate;t_eng;t_akpp;t_ext;p_fu
+1406835930;0;0;D2;0.0;71.91;0.00;W10035.9989;N3051.8007;19-45-30;31-07-2014;65535;65535;9;0;0;0;0;0;
+1406835931;0;0;D2;0.0;71.91;0.00;W10035.9989;N3051.8007;19-45-31;31-07-2014;65535;65535;9;0;0;0;0;0;
+etc...
+```
+
 ## File `menu.c`
 
 Configuration menu file. It config some parameters of BCOMP firmware in graphical menu on OLED-display. List of available parameters desctiption on `menu[]` list.
