@@ -72,6 +72,8 @@ time;speed;rpm;trans;batt;fuel;dfuel;lon;lat;gtime;gdate;t_eng;t_akpp;t_ext;p_fu
 etc...
 ```
 
+The first string consist description of columns, the next strings sens every second and consist actual data.
+
 ## File `menu.c`
 
 Configuration menu file. It config some parameters of BCOMP firmware in graphical menu on OLED-display. List of available parameters desctiption on `menu[]` list.
