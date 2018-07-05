@@ -4,10 +4,15 @@ File `bcomp.h`:
 * `VIRTUINO_SUPPORT` - set to 1, for supporting Virtuino communication.
 * `INSIDE_VERSION` - set to 1, for setting inside version.
 * `PAJERO_SPECIFIC` - set to 1, for include specific functions for Mitsubishi Pajero Sport.
+* `NISSAN_SPECIFIC` - set to 1, for include specific functions for Nissan (CVT-transmission reading).
 * `GRAPH_SUPPORT` - set to 0, for disable OLED-screen support (only elog or Virtuino output data).
 * `ELOG_SUPPORT` - set to 1, for sending data to uart-logger device. Unsupport this option with `VIRTUINO_SUPPORT`.
 * `WARNING_SUPPORT` - set to 1, for supporting warnings (beep sygnals and show messages, if `GRATH_SUPPORT`).
 * `NMEA_SUPPORT` - set to 1, for minimal supporting NMEA protocol (decode RMC messages).
+* `BUTTONS_ANALOG` - support analog (resistive matrix) buttons.
+* `OLED_SSD1306_SUPPORT` - support OLED 128x64 screen on SSD1306.
+* `OLED_SH1106_SUPPORT` - support OLED 128x64 screen on SH1106.
+* `WHELLS_DRAW_SUPPORT` - support wheels screen. 
 
 File `dbg.h`:
 * `_DBGOUT` - define it for debug outputs via `DBG()` function to UART.
@@ -26,6 +31,10 @@ File `buttons.h`
 ## File `obd.c`
 
 This module realize transport for SAE J1979 and requests list of PIDs description in `pids_list[]` structure.
+
+## File `obd_pids.h`
+
+This file consist PIDs defines, include vendor specific PIDs.
 
 ## File `bcomp_v2.c`
 
