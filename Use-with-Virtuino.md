@@ -18,3 +18,7 @@ Connect bluetooth module to BCOMP11HW. You need connect VCC, RX, TX and GND. I t
 Sample include small information:
 
 <img src="http://igorkov.org/images/bcomp11v2/bcomp11-virtuino-sample.png">
+
+# Other
+
+Virtuino support may be combine with BCOMP functionality, exсept NMEA and ELOG functionality.
